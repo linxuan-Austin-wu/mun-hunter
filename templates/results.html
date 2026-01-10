@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>搜索结果 - MUN Hunter</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        .search-info {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        .result-item {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        .result-title {
+            color: #3498db;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        .result-meta {
+            color: #7f8c8d;
+            font-size: 14px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .result-source {
+            font-weight: bold;
+        }
+        .result-year {
+            background-color: #3498db;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+        .result-content {
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+        .result-url {
+            color: #3498db;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .result-url:hover {
+            text-decoration: underline;
+        }
+        .back-link {
+            display: inline-block;
+            background-color: #3498db;
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+        .back-link:hover {
+            background-color: #2980b9;
+        }
+        .no-results {
+            background-color: #fff;
+            padding: 40px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            color: #7f8c8d;
+        }
+        /* 分类导航样式 */
+        .category-nav {
+            background-color: #fff;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        .category-nav button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            margin: 0 5px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .category-nav button.active {
+            background-color: #2980b9;
+            font-weight: bold;
+        }
+        .category-nav button:hover {
+            background-color: #2980b9;
+        }
+        /* 分类结果容器 */
+        .category-container {
+            display: none;
+        }
+        .category-container.active {
+            display: block;
+        }
+        /* 分类标题 */
+        .category-title {
+            color: #2c3e50;
+            font-size: 20px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #3498db;
+        }
+        /* 子分类容器 */
+        .subcategory-container {
+            margin-bottom: 30px;
+        }
+        .subcategory-title {
+            color: #3498db;
+            font-size: 18px;
+            margin-bottom: 15px;
+            background-color: #f8f9fa;
+            padding: 10px;
+            border-radius: 4px;
+        }
+        /* 结果统计 */
+        .result-count {
+            color: #7f8c8d;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+        /* 收藏按钮样式 */
+        .favorite-btn {
+            background-color: #f39c12;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            margin-left: 10px;
+            transition: background-color 0.3s;
+        }
+        .favorite-btn:hover {
+            background-color: #e67e22;
+        }
+        .favorite-btn.active {
+            background-color: #e74c3c;
+        }
+        .favorite-btn.active:hover {
+            background-color: #c0392b;
+        }
+        /* 国家信息卡片 */
+        .country-info {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        .country-info h2 {
+            color: #2c3e50;
+            margin-top: 0;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .country-info p {
+            color: #34495e;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+        .country-info .official-website {
+            color: #3498db;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .country-info .official-website:hover {
+            text-decoration: underline;
+        }
+        /* 收藏列表 */
+        .favorites-section {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        .favorites-section h2 {
+            color: #2c3e50;
+            margin-top: 0;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .favorites-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .favorites-list li {
+            padding: 10px;
+            border-bottom: 1px solid #ecf0f1;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .favorites-list li:last-child {
+            border-bottom: none;
+        }
+        .favorites-list .fav-title {
+            flex: 1;
+            color: #2c3e50;
+        }
+        .favorites-list .fav-url {
+            color: #3498db;
+            text-decoration: none;
+            margin-right: 10px;
+        }
+        .favorites-list .fav-url:hover {
+            text-decoration: underline;
+        }
+        .favorites-list .remove-btn {
+            background-color: #e74c3c;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+        .favorites-list .remove-btn:hover {
+            background-color: #c0392b;
+        }
+        .no-favorites {
+            color: #7f8c8d;
+            text-align: center;
+            padding: 20px;
+        }
+        /* 移动端响应式设计 */
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            .export-buttons {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .export-buttons label {
+                margin-bottom: 10px;
+                margin-right: 0;
+            }
+            .export-btn {
+                width: 100%;
+                margin-bottom: 10px;
+            }
+            .category-nav {
+                flex-wrap: wrap;
+            }
+            .category-nav button {
+                margin: 5px;
+                flex: 1 1 auto;
+            }
+            .result-meta {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .result-year {
+                margin-top: 5px;
+            }
+        }
+    </style>
+    <script>
+        var currentResults = {{ all_results|tojson|safe }};
+        var currentCountry = {{ country|tojson|safe }};
+        var currentTopic = {{ topic|tojson|safe }};
+        var favorites = JSON.parse(localStorage.getItem('mun_favorites') || '[]');
+        
+        if (!currentResults) {
+            currentResults = [];
+        }
+        if (!currentCountry) {
+            currentCountry = '';
+        }
+        if (!currentTopic) {
+            currentTopic = '';
+        }
+        
+        function showCategory(categoryName) {
+            var containers = document.querySelectorAll('.category-container');
+            containers.forEach(function(container) {
+                container.classList.remove('active');
+            });
+            
+            var buttons = document.querySelectorAll('.category-nav button');
+            buttons.forEach(function(button) {
+                button.classList.remove('active');
+            });
+            
+            var targetContainer = document.getElementById(categoryName);
+            if (targetContainer) {
+                targetContainer.classList.add('active');
+            }
+            
+            var targetButton = document.querySelector('[onclick="showCategory(\'' + categoryName + '\')"]');
+            if (targetButton) {
+                targetButton.classList.add('active');
+            }
+        }
+        
+        function toggleFavorite(url, title, button) {
+            var index = favorites.findIndex(function(fav) {
+                return fav.url === url;
+            });
+            
+            if (index === -1) {
+                favorites.push({
+                    url: url,
+                    title: title,
+                    country: currentCountry,
+                    topic: currentTopic,
+                    addedAt: new Date().toISOString()
+                });
+                button.classList.add('active');
+                button.textContent = '已收藏';
+            } else {
+                favorites.splice(index, 1);
+                button.classList.remove('active');
+                button.textContent = '收藏';
+            }
+            
+            localStorage.setItem('mun_favorites', JSON.stringify(favorites));
+            renderFavorites();
+        }
+        
+        function removeFavorite(url) {
+            favorites = favorites.filter(function(fav) {
+                return fav.url !== url;
+            });
+            localStorage.setItem('mun_favorites', JSON.stringify(favorites));
+            renderFavorites();
+            
+            var buttons = document.querySelectorAll('.favorite-btn');
+            buttons.forEach(function(btn) {
+                var btnUrl = btn.getAttribute('data-url');
+                if (btnUrl === url) {
+                    btn.classList.remove('active');
+                    btn.textContent = '收藏';
+                }
+            });
+        }
+        
+        function renderFavorites() {
+            var container = document.getElementById('favorites-list');
+            if (!container) return;
+            
+            if (favorites.length === 0) {
+                container.innerHTML = '<p class="no-favorites">暂无收藏的文献</p>';
+                return;
+            }
+            
+            var html = '<ul class="favorites-list">';
+            favorites.forEach(function(fav) {
+                html += '<li>';
+                html += '<span class="fav-title">' + fav.title + '</span>';
+                html += '<a href="' + fav.url + '" class="fav-url" target="_blank">查看</a>';
+                html += '<button class="remove-btn" onclick="removeFavorite(\'' + fav.url + '\')">删除</button>';
+                html += '</li>';
+            });
+            html += '</ul>';
+            
+            container.innerHTML = html;
+        }
+        
+        function checkFavoriteStatus() {
+            var buttons = document.querySelectorAll('.favorite-btn');
+            buttons.forEach(function(btn) {
+                var url = btn.getAttribute('data-url');
+                var isFav = favorites.some(function(fav) {
+                    return fav.url === url;
+                });
+                
+                if (isFav) {
+                    btn.classList.add('active');
+                    btn.textContent = '已收藏';
+                } else {
+                    btn.classList.remove('active');
+                    btn.textContent = '收藏';
+                }
+            });
+        }
+        
+        window.onload = function() {
+            showCategory('all');
+            renderFavorites();
+            checkFavoriteStatus();
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <h1>MUN Hunter - 搜索结果</h1>
+        <a href="/" class="back-link">返回搜索页</a>
+        <div class="search-info">
+            <strong>搜索条件:</strong> 国家 = {{ country }}, 议题 = {{ topic }}
+            {% if all_results %}
+                <br><strong>结果数量:</strong> {{ all_results|length }} 条记录
+            {% endif %}
+        </div>
+        
+        <!-- 国家信息卡片 -->
+        {% if country_info %}
+        <div class="country-info">
+            <h2>{{ country_info.name }} 官方信息</h2>
+            <p><strong>官方名称:</strong> {{ country_info.official_name }}</p>
+            <p><strong>官方网站:</strong> <a href="{{ country_info.official_website }}" class="official-website" target="_blank">访问官方网站</a></p>
+            <p><strong>联合国常驻代表团:</strong> <a href="{{ country_info.un_mission }}" class="official-website" target="_blank">查看联合国页面</a></p>
+            <p><strong>国家简介:</strong> {{ country_info.description }}</p>
+        </div>
+        {% endif %}
+        
+        <!-- 收藏列表 -->
+        <div class="favorites-section">
+            <h2>我的收藏</h2>
+            <div id="favorites-list">
+                <p class="no-favorites">加载中...</p>
+            </div>
+        </div>
+        
+        <!-- 分类导航 -->
+        <div class="category-nav">
+            <button onclick="showCategory('all')">全部结果</button>
+            {% if by_committee %}<button onclick="showCategory('by_committee')">按委员会分类</button>{% endif %}
+            {% if by_year %}<button onclick="showCategory('by_year')">按年份分类</button>{% endif %}
+        </div>
+        
+        <!-- 全部结果 -->
+        <div id="all" class="category-container">
+            <div class="result-count">显示全部 {{ all_results|length }} 条结果</div>
+            
+            {% if all_results %}
+                {% for result in all_results %}
+                    <div class="result-item">
+                        <div class="result-title">{{ result.title }}</div>
+                        <div class="result-meta">
+                            <span class="result-source">来源: {{ result.source }}</span>
+                            <span class="result-year">年份: {{ result.year }}</span>
+                        </div>
+                        {% if result.keywords %}
+                        <div class="result-content">
+                            <strong>关键词:</strong> {{ result.keywords|join(', ') }}
+                        </div>
+                        {% endif %}
+                        <div>
+                            <a href="{{ result.url }}" class="result-url" target="_blank">查看完整决议</a>
+                            <button class="favorite-btn" data-url="{{ result.url }}" data-title="{{ result.title }}" onclick="toggleFavorite('{{ result.url }}', '{{ result.title }}', this)">收藏</button>
+                        </div>
+                    </div>
+                {% endfor %}
+            {% else %}
+                <div class="no-results">
+                    <h3>未找到相关结果</h3>
+                    <p>请尝试调整搜索关键词</p>
+                </div>
+            {% endif %}
+        </div>
+        
+        <!-- 按委员会分类 -->
+        {% if by_committee %}
+        <div id="by_committee" class="category-container">
+            <div class="category-title">按委员会分类</div>
+            
+            {% for committee, committee_results in by_committee.items() %}
+                <div class="subcategory-container">
+                    <div class="subcategory-title">{{ committee }} ({{ committee_results|length }} 条)</div>
+                    
+                    {% for result in committee_results %}
+                        <div class="result-item">
+                            <div class="result-title">{{ result.title }}</div>
+                            <div class="result-meta">
+                                <span class="result-source">来源: {{ result.source }}</span>
+                                <span class="result-year">年份: {{ result.year }}</span>
+                            </div>
+                            {% if result.keywords %}
+                        <div class="result-content">
+                            <strong>关键词:</strong> {{ result.keywords|join(', ') }}
+                        </div>
+                        {% endif %}
+                            <a href="{{ result.url }}" class="result-url" target="_blank">查看完整决议</a>
+                        </div>
+                    {% endfor %}
+                </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+        
+        <!-- 按年份分类 -->
+        {% if by_year %}
+        <div id="by_year" class="category-container">
+            <div class="category-title">按年份分类</div>
+            
+            {% for year, year_results in by_year.items() %}
+                <div class="subcategory-container">
+                    <div class="subcategory-title">{{ year }}年 ({{ year_results|length }} 条)</div>
+                    
+                    {% for result in year_results %}
+                        <div class="result-item">
+                            <div class="result-title">{{ result.title }}</div>
+                            <div class="result-meta">
+                                <span class="result-source">来源: {{ result.source }}</span>
+                                <span class="result-year">年份: {{ result.year }}</span>
+                            </div>
+                            {% if result.keywords %}
+                            <div class="result-content">
+                                <strong>关键词:</strong> {{ result.keywords|join(', ') }}
+                            </div>
+                            {% endif %}
+                            <a href="{{ result.url }}" class="result-url" target="_blank">查看完整决议</a>
+                        </div>
+                    {% endfor %}
+                </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>

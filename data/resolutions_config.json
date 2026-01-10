@@ -1,0 +1,217 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "last_updated": "2026-01-07",
+    "total_resolutions": 50,
+    "categories": ["hot", "economy", "climate", "security", "development"]
+  },
+  "hot_resolutions": {
+    "description": "高频搜索的热点决议，优先加载到L1缓存",
+    "resolutions": [
+      {
+        "id": "sc_2656",
+        "title": "Security Council Resolution 2656 on Ukraine",
+        "url": "https://www.un.org/securitycouncil/resolutions/documents/2022/sc-2656-2022",
+        "source": "Security Council",
+        "year": "2022",
+        "priority": 10,
+        "keywords": ["ukraine", "security", "conflict"],
+        "countries": ["ukraine", "russia"],
+        "topics": ["security", "conflict"]
+      },
+      {
+        "id": "sc_2712",
+        "title": "Security Council Resolution 2712 on Gaza",
+        "url": "https://www.un.org/securitycouncil/resolutions/documents/2023/sc-2712-2023",
+        "source": "Security Council",
+        "year": "2023",
+        "priority": 10,
+        "keywords": ["gaza", "israel", "palestine", "security"],
+        "countries": ["israel", "palestine"],
+        "topics": ["security", "conflict"]
+      },
+      {
+        "id": "ga_78_1",
+        "title": "General Assembly Resolution 78/1 on Quadrennial Comprehensive Policy Review",
+        "url": "https://www.un.org/en/ga/78/res/1",
+        "source": "General Assembly",
+        "year": "2023",
+        "priority": 9,
+        "keywords": ["development", "policy", "review"],
+        "countries": [],
+        "topics": ["development", "policy"]
+      },
+      {
+        "id": "ga_75_1",
+        "title": "General Assembly Resolution 75/1 on Common Agenda for the Future",
+        "url": "https://www.un.org/en/ga/75/res/1",
+        "source": "General Assembly",
+        "year": "2020",
+        "priority": 9,
+        "keywords": ["future", "agenda", "development"],
+        "countries": [],
+        "topics": ["development", "future"]
+      }
+    ]
+  },
+  "category_resolutions": {
+    "economy": {
+      "description": "经济相关决议",
+      "resolutions": [
+        {
+          "id": "sc_2626",
+          "title": "Security Council Resolution 2626 on Economic Recovery",
+          "url": "https://www.un.org/securitycouncil/resolutions/documents/2022/sc-2626-2022",
+          "source": "Security Council",
+          "year": "2022",
+          "priority": 7,
+          "keywords": ["economic", "recovery", "development"],
+          "countries": [],
+          "topics": ["economy", "development"]
+        },
+        {
+          "id": "ga_78_10",
+          "title": "General Assembly Resolution 78/10 on Economic Cooperation",
+          "url": "https://www.un.org/en/ga/78/res/10",
+          "source": "General Assembly",
+          "year": "2024",
+          "priority": 7,
+          "keywords": ["economic", "cooperation", "development"],
+          "countries": [],
+          "topics": ["economy", "cooperation"]
+        },
+        {
+          "id": "ga_75_2",
+          "title": "General Assembly Resolution 75/2 on 2030 Agenda for Sustainable Development",
+          "url": "https://www.un.org/en/ga/75/res/2",
+          "source": "General Assembly",
+          "year": "2020",
+          "priority": 8,
+          "keywords": ["sustainable", "development", "2030", "agenda"],
+          "countries": [],
+          "topics": ["economy", "development", "sustainability"]
+        }
+      ]
+    },
+    "climate": {
+      "description": "气候变化相关决议",
+      "resolutions": [
+        {
+          "id": "sc_2593",
+          "title": "Security Council Resolution 2593 on Climate Change",
+          "url": "https://www.un.org/securitycouncil/resolutions/documents/2021/sc-2593-2021",
+          "source": "Security Council",
+          "year": "2021",
+          "priority": 7,
+          "keywords": ["climate", "change", "environment"],
+          "countries": [],
+          "topics": ["climate", "environment"]
+        },
+        {
+          "id": "ga_76_1",
+          "title": "General Assembly Resolution 76/1 on Omnibus Resolution on Climate Change",
+          "url": "https://www.un.org/en/ga/76/res/1",
+          "source": "General Assembly",
+          "year": "2021",
+          "priority": 7,
+          "keywords": ["climate", "change", "environment"],
+          "countries": [],
+          "topics": ["climate", "environment"]
+        }
+      ]
+    },
+    "security": {
+      "description": "安全相关决议",
+      "resolutions": [
+        {
+          "id": "sc_2687",
+          "title": "Security Council Resolution 2687 on Syria",
+          "url": "https://www.un.org/securitycouncil/resolutions/documents/2022/sc-2687-2022",
+          "source": "Security Council",
+          "year": "2022",
+          "priority": 7,
+          "keywords": ["syria", "security", "conflict"],
+          "countries": ["syria"],
+          "topics": ["security", "conflict"]
+        },
+        {
+          "id": "sc_2701",
+          "title": "Security Council Resolution 2701 on Sudan",
+          "url": "https://www.un.org/securitycouncil/resolutions/documents/2023/sc-2701-2023",
+          "source": "Security Council",
+          "year": "2023",
+          "priority": 7,
+          "keywords": ["sudan", "security", "conflict"],
+          "countries": ["sudan"],
+          "topics": ["security", "conflict"]
+        },
+        {
+          "id": "sc_2694",
+          "title": "Security Council Resolution 2694 on Afghanistan",
+          "url": "https://www.un.org/securitycouncil/resolutions/documents/2023/sc-2694-2023",
+          "source": "Security Council",
+          "year": "2023",
+          "priority": 7,
+          "keywords": ["afghanistan", "security", "conflict"],
+          "countries": ["afghanistan"],
+          "topics": ["security", "conflict"]
+        }
+      ]
+    },
+    "development": {
+      "description": "发展相关决议",
+      "resolutions": [
+        {
+          "id": "sc_2675",
+          "title": "Security Council Resolution 2675 on Sustainable Development",
+          "url": "https://www.un.org/securitycouncil/resolutions/documents/2023/sc-2675-2023",
+          "source": "Security Council",
+          "year": "2023",
+          "priority": 7,
+          "keywords": ["sustainable", "development"],
+          "countries": [],
+          "topics": ["development", "sustainability"]
+        },
+        {
+          "id": "ga_77_1",
+          "title": "General Assembly Resolution 77/1 on Follow-up to COVID-19 Pandemic",
+          "url": "https://www.un.org/en/ga/77/res/1",
+          "source": "General Assembly",
+          "year": "2022",
+          "priority": 7,
+          "keywords": ["covid", "pandemic", "health", "development"],
+          "countries": [],
+          "topics": ["health", "development"]
+        }
+      ]
+    }
+  },
+  "country_specific": {
+    "china": {
+      "resolutions": [
+        {
+          "id": "china_econ_1",
+          "title": "China Economic Cooperation Resolution",
+          "url": "https://www.un.org/en/ga/resolutions",
+          "source": "General Assembly",
+          "year": "2023",
+          "priority": 8,
+          "keywords": ["china", "economic", "cooperation"],
+          "countries": ["china"],
+          "topics": ["economy", "cooperation"]
+        },
+        {
+          "id": "china_dev_1",
+          "title": "China Sustainable Development Partnership",
+          "url": "https://www.un.org/en/ga/resolutions",
+          "source": "General Assembly",
+          "year": "2023",
+          "priority": 8,
+          "keywords": ["china", "sustainable", "development"],
+          "countries": ["china"],
+          "topics": ["development", "sustainability"]
+        }
+      ]
+    }
+  }
+}

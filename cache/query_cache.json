@@ -1,0 +1,530 @@
+{
+  "china_economy": {
+    "results": [
+      {
+        "title": "China Economic Cooperation Resolution",
+        "url": "https://www.un.org/en/ga/resolutions",
+        "source": "General Assembly",
+        "year": "2023",
+        "priority": 8,
+        "keywords": [
+          "china",
+          "economic",
+          "cooperation"
+        ],
+        "countries": [
+          "china"
+        ],
+        "topics": [
+          "economy",
+          "cooperation"
+        ],
+        "id": "china_econ_1"
+      }
+    ],
+    "timestamp": "2026-01-08T22:48:45.707682",
+    "country": "china",
+    "topic": "economy"
+  },
+  "usa_climate": {
+    "results": [
+      {
+        "title": "Security Council Resolution 2593 on Climate Change",
+        "url": "https://www.un.org/securitycouncil/resolutions/documents/2021/sc-2593-2021",
+        "source": "Security Council",
+        "year": "2021",
+        "priority": 7,
+        "keywords": [
+          "climate",
+          "change",
+          "environment"
+        ],
+        "countries": [],
+        "topics": [
+          "climate",
+          "environment"
+        ],
+        "id": "sc_2593"
+      },
+      {
+        "title": "General Assembly Resolution 76/1 on Omnibus Resolution on Climate Change",
+        "url": "https://www.un.org/en/ga/76/res/1",
+        "source": "General Assembly",
+        "year": "2021",
+        "priority": 7,
+        "keywords": [
+          "climate",
+          "change",
+          "environment"
+        ],
+        "countries": [],
+        "topics": [
+          "climate",
+          "environment"
+        ],
+        "id": "ga_76_1"
+      }
+    ],
+    "timestamp": "2026-01-08T22:49:14.603754",
+    "country": "usa",
+    "topic": "climate"
+  },
+  "france_security": {
+    "results": [
+      {
+        "title": "Security Council Resolution 2656 on Ukraine",
+        "url": "https://www.un.org/securitycouncil/resolutions/documents/2022/sc-2656-2022",
+        "source": "Security Council",
+        "year": "2022",
+        "priority": 10,
+        "keywords": [
+          "ukraine",
+          "security",
+          "conflict"
+        ],
+        "countries": [
+          "ukraine",
+          "russia"
+        ],
+        "topics": [
+          "security",
+          "conflict"
+        ],
+        "id": "sc_2656"
+      },
+      {
+        "title": "Security Council Resolution 2712 on Gaza",
+        "url": "https://www.un.org/securitycouncil/resolutions/documents/2023/sc-2712-2023",
+        "source": "Security Council",
+        "year": "2023",
+        "priority": 10,
+        "keywords": [
+          "gaza",
+          "israel",
+          "palestine",
+          "security"
+        ],
+        "countries": [
+          "israel",
+          "palestine"
+        ],
+        "topics": [
+          "security",
+          "conflict"
+        ],
+        "id": "sc_2712"
+      },
+      {
+        "title": "Security Council Resolution 2687 on Syria",
+        "url": "https://www.un.org/securitycouncil/resolutions/documents/2022/sc-2687-2022",
+        "source": "Security Council",
+        "year": "2022",
+        "priority": 7,
+        "keywords": [
+          "syria",
+          "security",
+          "conflict"
+        ],
+        "countries": [
+          "syria"
+        ],
+        "topics": [
+          "security",
+          "conflict"
+        ],
+        "id": "sc_2687"
+      },
+      {
+        "title": "Security Council Resolution 2701 on Sudan",
+        "url": "https://www.un.org/securitycouncil/resolutions/documents/2023/sc-2701-2023",
+        "source": "Security Council",
+        "year": "2023",
+        "priority": 7,
+        "keywords": [
+          "sudan",
+          "security",
+          "conflict"
+        ],
+        "countries": [
+          "sudan"
+        ],
+        "topics": [
+          "security",
+          "conflict"
+        ],
+        "id": "sc_2701"
+      },
+      {
+        "title": "Security Council Resolution 2694 on Afghanistan",
+        "url": "https://www.un.org/securitycouncil/resolutions/documents/2023/sc-2694-2023",
+        "source": "Security Council",
+        "year": "2023",
+        "priority": 7,
+        "keywords": [
+          "afghanistan",
+          "security",
+          "conflict"
+        ],
+        "countries": [
+          "afghanistan"
+        ],
+        "topics": [
+          "security",
+          "conflict"
+        ],
+        "id": "sc_2694"
+      }
+    ],
+    "timestamp": "2026-01-08T22:48:31.391781",
+    "country": "france",
+    "topic": "security"
+  },
+  "germany_economy": {
+    "results": [
+      {
+        "title": "S/RES/2744",
+        "url": "https://docs.un.org/en/S/RES/2744(2024)",
+        "content": "",
+        "keywords": [
+          "res"
+        ],
+        "source": "General Assembly",
+        "year": "2744"
+      }
+    ],
+    "timestamp": "2026-01-08T22:48:59.851850",
+    "country": "germany",
+    "topic": "economy"
+  },
+  "japan_economy": {
+    "results": [
+      {
+        "title": "S/RES/2744",
+        "url": "https://docs.un.org/en/S/RES/2744(2024)",
+        "content": "",
+        "keywords": [
+          "res"
+        ],
+        "source": "General Assembly",
+        "year": "2744"
+      }
+    ],
+    "timestamp": "2026-01-08T22:49:40.962592",
+    "country": "japan",
+    "topic": "economy"
+  },
+  "china_climate": {
+    "results": [
+      {
+        "title": "China Economic Cooperation Resolution",
+        "url": "https://www.un.org/en/ga/resolutions",
+        "source": "General Assembly",
+        "year": "2023",
+        "priority": 8,
+        "keywords": [
+          "china",
+          "economic",
+          "cooperation"
+        ],
+        "countries": [
+          "china"
+        ],
+        "topics": [
+          "economy",
+          "cooperation"
+        ],
+        "id": "china_econ_1"
+      },
+      {
+        "title": "China Sustainable Development Partnership",
+        "url": "https://www.un.org/en/ga/resolutions",
+        "source": "General Assembly",
+        "year": "2023",
+        "priority": 8,
+        "keywords": [
+          "china",
+          "sustainable",
+          "development"
+        ],
+        "countries": [
+          "china"
+        ],
+        "topics": [
+          "development",
+          "sustainability"
+        ],
+        "id": "china_dev_1"
+      },
+      {
+        "title": "Security Council Resolution 2593 on Climate Change",
+        "url": "https://www.un.org/securitycouncil/resolutions/documents/2021/sc-2593-2021",
+        "source": "Security Council",
+        "year": "2021",
+        "priority": 7,
+        "keywords": [
+          "climate",
+          "change",
+          "environment"
+        ],
+        "countries": [],
+        "topics": [
+          "climate",
+          "environment"
+        ],
+        "id": "sc_2593"
+      },
+      {
+        "title": "General Assembly Resolution 76/1 on Omnibus Resolution on Climate Change",
+        "url": "https://www.un.org/en/ga/76/res/1",
+        "source": "General Assembly",
+        "year": "2021",
+        "priority": 7,
+        "keywords": [
+          "climate",
+          "change",
+          "environment"
+        ],
+        "countries": [],
+        "topics": [
+          "climate",
+          "environment"
+        ],
+        "id": "ga_76_1"
+      }
+    ],
+    "timestamp": "2026-01-10T11:01:33.549192",
+    "country": "china",
+    "topic": "climate"
+  },
+  "china_peacekeeping": {
+    "results": [
+      {
+        "title": "China Economic Cooperation Resolution",
+        "url": "https://www.un.org/en/ga/resolutions",
+        "source": "General Assembly",
+        "year": "2023",
+        "priority": 8,
+        "keywords": [
+          "china",
+          "economic",
+          "cooperation"
+        ],
+        "countries": [
+          "china"
+        ],
+        "topics": [
+          "economy",
+          "cooperation"
+        ],
+        "id": "china_econ_1"
+      },
+      {
+        "title": "China Sustainable Development Partnership",
+        "url": "https://www.un.org/en/ga/resolutions",
+        "source": "General Assembly",
+        "year": "2023",
+        "priority": 8,
+        "keywords": [
+          "china",
+          "sustainable",
+          "development"
+        ],
+        "countries": [
+          "china"
+        ],
+        "topics": [
+          "development",
+          "sustainability"
+        ],
+        "id": "china_dev_1"
+      }
+    ],
+    "timestamp": "2026-01-09T23:07:40.737424",
+    "country": "china",
+    "topic": "peacekeeping"
+  },
+  "china_security": {
+    "results": [
+      {
+        "title": "Security Council Resolution 2656 on Ukraine",
+        "url": "https://www.un.org/securitycouncil/resolutions/documents/2022/sc-2656-2022",
+        "source": "Security Council",
+        "year": "2022",
+        "priority": 10,
+        "keywords": [
+          "ukraine",
+          "security",
+          "conflict"
+        ],
+        "countries": [
+          "ukraine",
+          "russia"
+        ],
+        "topics": [
+          "security",
+          "conflict"
+        ],
+        "id": "sc_2656"
+      },
+      {
+        "title": "Security Council Resolution 2712 on Gaza",
+        "url": "https://www.un.org/securitycouncil/resolutions/documents/2023/sc-2712-2023",
+        "source": "Security Council",
+        "year": "2023",
+        "priority": 10,
+        "keywords": [
+          "gaza",
+          "israel",
+          "palestine",
+          "security"
+        ],
+        "countries": [
+          "israel",
+          "palestine"
+        ],
+        "topics": [
+          "security",
+          "conflict"
+        ],
+        "id": "sc_2712"
+      },
+      {
+        "title": "China Economic Cooperation Resolution",
+        "url": "https://www.un.org/en/ga/resolutions",
+        "source": "General Assembly",
+        "year": "2023",
+        "priority": 8,
+        "keywords": [
+          "china",
+          "economic",
+          "cooperation"
+        ],
+        "countries": [
+          "china"
+        ],
+        "topics": [
+          "economy",
+          "cooperation"
+        ],
+        "id": "china_econ_1"
+      },
+      {
+        "title": "China Sustainable Development Partnership",
+        "url": "https://www.un.org/en/ga/resolutions",
+        "source": "General Assembly",
+        "year": "2023",
+        "priority": 8,
+        "keywords": [
+          "china",
+          "sustainable",
+          "development"
+        ],
+        "countries": [
+          "china"
+        ],
+        "topics": [
+          "development",
+          "sustainability"
+        ],
+        "id": "china_dev_1"
+      },
+      {
+        "title": "Security Council Resolution 2687 on Syria",
+        "url": "https://www.un.org/securitycouncil/resolutions/documents/2022/sc-2687-2022",
+        "source": "Security Council",
+        "year": "2022",
+        "priority": 7,
+        "keywords": [
+          "syria",
+          "security",
+          "conflict"
+        ],
+        "countries": [
+          "syria"
+        ],
+        "topics": [
+          "security",
+          "conflict"
+        ],
+        "id": "sc_2687"
+      },
+      {
+        "title": "Security Council Resolution 2701 on Sudan",
+        "url": "https://www.un.org/securitycouncil/resolutions/documents/2023/sc-2701-2023",
+        "source": "Security Council",
+        "year": "2023",
+        "priority": 7,
+        "keywords": [
+          "sudan",
+          "security",
+          "conflict"
+        ],
+        "countries": [
+          "sudan"
+        ],
+        "topics": [
+          "security",
+          "conflict"
+        ],
+        "id": "sc_2701"
+      },
+      {
+        "title": "Security Council Resolution 2694 on Afghanistan",
+        "url": "https://www.un.org/securitycouncil/resolutions/documents/2023/sc-2694-2023",
+        "source": "Security Council",
+        "year": "2023",
+        "priority": 7,
+        "keywords": [
+          "afghanistan",
+          "security",
+          "conflict"
+        ],
+        "countries": [
+          "afghanistan"
+        ],
+        "topics": [
+          "security",
+          "conflict"
+        ],
+        "id": "sc_2694"
+      }
+    ],
+    "timestamp": "2026-01-10T11:01:11.113359",
+    "country": "china",
+    "topic": "security"
+  },
+  "usa_human rights": {
+    "results": [
+      {
+        "title": "S/RES/2744",
+        "url": "https://docs.un.org/en/S/RES/2744(2024)",
+        "content": "",
+        "keywords": [
+          "res"
+        ],
+        "source": "General Assembly",
+        "year": "2744"
+      }
+    ],
+    "timestamp": "2026-01-09T23:13:30.731586",
+    "country": "usa",
+    "topic": "human rights"
+  },
+  "usa_peacekeeping": {
+    "results": [
+      {
+        "title": "S/RES/2744",
+        "url": "https://docs.un.org/en/S/RES/2744(2024)",
+        "content": "",
+        "keywords": [
+          "res"
+        ],
+        "source": "General Assembly",
+        "year": "2744"
+      }
+    ],
+    "timestamp": "2026-01-09T23:15:58.057024",
+    "country": "usa",
+    "topic": "peacekeeping"
+  }
+}

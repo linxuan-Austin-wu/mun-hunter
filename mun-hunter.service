@@ -1,0 +1,15 @@
+[Unit]
+Description=MUN Hunter Flask Application
+After=network.target
+
+[Service]
+Type=simple
+User=wulinxuan
+WorkingDirectory=/Users/wulinxuan/Documents/trae_projects/F
+Environment="PATH=/usr/local/bin:/usr/bin:/bin"
+ExecStart=/usr/local/bin/python3 /Users/wulinxuan/Documents/trae_projects/F/app_advanced.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,1318 @@
+{
+  "china": {
+    "name": "中国",
+    "official_name": "中华人民共和国",
+    "official_website": "https://www.gov.cn",
+    "un_mission": "https://www.un.org/en/member-states/china",
+    "description": "中国是世界上最大的发展中国家，联合国安理会常任理事国之一。中国积极参与联合国事务，致力于维护世界和平与发展，推动构建人类命运共同体。"
+  },
+  "united states": {
+    "name": "美国",
+    "official_name": "美利坚合众国",
+    "official_website": "https://www.usa.gov",
+    "un_mission": "https://www.un.org/en/member-states/united-states",
+    "description": "美国是世界上最大的经济体，联合国安理会常任理事国之一。美国在联合国事务中发挥重要作用，积极参与全球治理和国际合作。"
+  },
+  "united kingdom": {
+    "name": "英国",
+    "official_name": "大不列颠及北爱尔兰联合王国",
+    "official_website": "https://www.gov.uk",
+    "un_mission": "https://www.un.org/en/member-states/united-kingdom",
+    "description": "英国是联合国创始会员国之一，安理会常任理事国。英国在国际事务中具有重要影响力，致力于多边主义和全球治理。"
+  },
+  "france": {
+    "name": "法国",
+    "official_name": "法兰西共和国",
+    "official_website": "https://www.gouvernement.fr",
+    "un_mission": "https://www.un.org/en/member-states/france",
+    "description": "法国是联合国创始会员国和安理会常任理事国。法国积极推动多边主义，在国际事务中发挥重要作用。"
+  },
+  "russia": {
+    "name": "俄罗斯",
+    "official_name": "俄罗斯联邦",
+    "official_website": "http://www.gov.ru",
+    "un_mission": "https://www.un.org/en/member-states/russian-federation",
+    "description": "俄罗斯是联合国安理会常任理事国，在国际事务中具有重要影响力。俄罗斯积极参与联合国维和行动和国际合作。"
+  },
+  "syria": {
+    "name": "叙利亚",
+    "official_name": "叙利亚阿拉伯共和国",
+    "official_website": "http://www.syrian.gov.sy",
+    "un_mission": "https://www.un.org/en/member-states/syrian-arab-republic",
+    "description": "叙利亚是中东地区的重要国家，近年来面临复杂的地区局势。叙利亚政府积极参与联合国事务，寻求国际支持和合作。"
+  },
+  "japan": {
+    "name": "日本",
+    "official_name": "日本国",
+    "official_website": "https://www.kantei.go.jp",
+    "un_mission": "https://www.un.org/en/member-states/japan",
+    "description": "日本是世界第三大经济体，积极参与联合国事务。日本是联合国维和行动的主要出资国之一，致力于国际和平与发展。"
+  },
+  "germany": {
+    "name": "德国",
+    "official_name": "德意志联邦共和国",
+    "official_website": "https://www.bundesregierung.de",
+    "un_mission": "https://www.un.org/en/member-states/germany",
+    "description": "德国是欧洲最大的经济体，积极参与联合国事务。德国在气候变化、可持续发展等领域发挥领导作用。"
+  },
+  "india": {
+    "name": "印度",
+    "official_name": "印度共和国",
+    "official_website": "https://www.india.gov.in",
+    "un_mission": "https://www.un.org/en/member-states/india",
+    "description": "印度是世界上人口最多的民主国家，积极参与联合国事务。印度在联合国维和行动中贡献了大量人员。"
+  },
+  "brazil": {
+    "name": "巴西",
+    "official_name": "巴西联邦共和国",
+    "official_website": "https://www.gov.br",
+    "un_mission": "https://www.un.org/en/member-states/brazil",
+    "description": "巴西是南美洲最大的国家，积极参与联合国事务。巴西在环境保护和可持续发展领域发挥重要作用。"
+  },
+  "south korea": {
+    "name": "韩国",
+    "official_name": "大韩民国",
+    "official_website": "https://www.korea.kr",
+    "un_mission": "https://www.un.org/en/member-states/republic-of-korea",
+    "description": "韩国是亚洲四小龙之一，积极参与联合国事务。韩国在联合国维和行动中贡献显著。"
+  },
+  "australia": {
+    "name": "澳大利亚",
+    "official_name": "澳大利亚联邦",
+    "official_website": "https://www.australia.gov.au",
+    "un_mission": "https://www.un.org/en/member-states/australia",
+    "description": "澳大利亚是大洋洲最大的国家，积极参与联合国事务。澳大利亚在联合国维和行动中贡献突出。"
+  },
+  "canada": {
+    "name": "加拿大",
+    "official_name": "加拿大",
+    "official_website": "https://www.canada.ca",
+    "un_mission": "https://www.un.org/en/member-states/canada",
+    "description": "加拿大是北美重要国家，积极参与联合国事务。加拿大在联合国维和行动中贡献显著。"
+  },
+  "israel": {
+    "name": "以色列",
+    "official_name": "以色列国",
+    "official_website": "https://www.gov.il",
+    "un_mission": "https://www.un.org/en/member-states/israel",
+    "description": "以色列是中东地区的重要国家，面临复杂的地区局势。以色列积极参与联合国事务。"
+  },
+  "palestine": {
+    "name": "巴勒斯坦",
+    "official_name": "巴勒斯坦国",
+    "official_website": "https://www.mopa.gov.ps",
+    "un_mission": "https://www.un.org/en/member-states/state-of-palestine",
+    "description": "巴勒斯坦是联合国非会员观察员国，致力于通过和平方式解决巴以冲突。"
+  },
+  "ukraine": {
+    "name": "乌克兰",
+    "official_name": "乌克兰",
+    "official_website": "https://www.kmu.gov.ua",
+    "un_mission": "https://www.un.org/en/member-states/ukraine",
+    "description": "乌克兰是东欧重要国家，近年来面临地缘政治挑战。乌克兰积极参与联合国事务，寻求国际支持。"
+  },
+  "iran": {
+    "name": "伊朗",
+    "official_name": "伊朗伊斯兰共和国",
+    "official_website": "https://www.ir",
+    "un_mission": "https://www.un.org/en/member-states/islamic-republic-of-iran",
+    "description": "伊朗是中东地区的重要国家，在国际事务中具有重要影响力。伊朗积极参与联合国事务。"
+  },
+  "saudi arabia": {
+    "name": "沙特阿拉伯",
+    "official_name": "沙特阿拉伯王国",
+    "official_website": "https://www.mofa.gov.sa",
+    "un_mission": "https://www.un.org/en/member-states/saudi-arabia",
+    "description": "沙特阿拉伯是中东地区的重要国家，在国际事务中具有重要影响力。沙特积极参与联合国事务。"
+  },
+  "egypt": {
+    "name": "埃及",
+    "official_name": "阿拉伯埃及共和国",
+    "official_website": "https://www.egypt.gov.eg",
+    "un_mission": "https://www.un.org/en/member-states/egypt",
+    "description": "埃及是北非和中东地区的重要国家，积极参与联合国事务。埃及在地区和平进程中发挥重要作用。"
+  },
+  "turkey": {
+    "name": "土耳其",
+    "official_name": "土耳其共和国",
+    "official_website": "https://www.turkiye.gov.tr",
+    "un_mission": "https://www.un.org/en/member-states/turkiye",
+    "description": "土耳其是连接欧亚大陆的重要国家，积极参与联合国事务。土耳其在地区事务中发挥重要作用。"
+  },
+  "indonesia": {
+    "name": "印度尼西亚",
+    "official_name": "印度尼西亚共和国",
+    "official_website": "https://www.indonesia.go.id",
+    "un_mission": "https://www.un.org/en/member-states/indonesia",
+    "description": "印度尼西亚是东南亚最大的国家，积极参与联合国事务。印度尼西亚在地区合作中发挥重要作用。"
+  },
+  "mexico": {
+    "name": "墨西哥",
+    "official_name": "墨西哥合众国",
+    "official_website": "https://www.gob.mx",
+    "un_mission": "https://www.un.org/en/member-states/mexico",
+    "description": "墨西哥是拉丁美洲重要国家，积极参与联合国事务。墨西哥在国际合作中发挥重要作用。"
+  },
+  "south africa": {
+    "name": "南非",
+    "official_name": "南非共和国",
+    "official_website": "https://www.gov.za",
+    "un_mission": "https://www.un.org/en/member-states/south-africa",
+    "description": "南非是非洲重要国家，积极参与联合国事务。南非在非洲事务中发挥重要作用。"
+  },
+  "nigeria": {
+    "name": "尼日利亚",
+    "official_name": "尼日利亚联邦共和国",
+    "official_website": "https://www.gov.ng",
+    "un_mission": "https://www.un.org/en/member-states/nigeria",
+    "description": "尼日利亚是非洲人口最多的国家，积极参与联合国事务。尼日利亚在地区事务中发挥重要作用。"
+  },
+  "argentina": {
+    "name": "阿根廷",
+    "official_name": "阿根廷共和国",
+    "official_website": "https://www.argentina.gob.ar",
+    "un_mission": "https://www.un.org/en/member-states/argentina",
+    "description": "阿根廷是南美洲重要国家，积极参与联合国事务。阿根廷在国际合作中发挥重要作用。"
+  },
+  "pakistan": {
+    "name": "巴基斯坦",
+    "official_name": "巴基斯坦伊斯兰共和国",
+    "official_website": "https://www.gov.pk",
+    "un_mission": "https://www.un.org/en/member-states/pakistan",
+    "description": "巴基斯坦是南亚重要国家，积极参与联合国事务。巴基斯坦在联合国维和行动中贡献显著。"
+  },
+  "bangladesh": {
+    "name": "孟加拉国",
+    "official_name": "孟加拉人民共和国",
+    "official_website": "https://www.gov.bd",
+    "un_mission": "https://www.un.org/en/member-states/bangladesh",
+    "description": "孟加拉国是南亚重要国家，积极参与联合国事务。孟加拉国是联合国维和行动的主要出兵国之一。"
+  },
+  "philippines": {
+    "name": "菲律宾",
+    "official_name": "菲律宾共和国",
+    "official_website": "https://www.gov.ph",
+    "un_mission": "https://www.un.org/en/member-states/philippines",
+    "description": "菲律宾是东南亚重要国家，积极参与联合国事务。菲律宾在地区合作中发挥重要作用。"
+  },
+  "vietnam": {
+    "name": "越南",
+    "official_name": "越南社会主义共和国",
+    "official_website": "https://www.chinhphu.vn",
+    "un_mission": "https://www.un.org/en/member-states/vietnam",
+    "description": "越南是东南亚重要国家，积极参与联合国事务。越南在地区合作中发挥重要作用。"
+  },
+  "thailand": {
+    "name": "泰国",
+    "official_name": "泰王国",
+    "official_website": "https://www.thaigov.go.th",
+    "un_mission": "https://www.un.org/en/member-states/thailand",
+    "description": "泰国是东南亚重要国家，积极参与联合国事务。泰国在地区合作中发挥重要作用。"
+  },
+  "malaysia": {
+    "name": "马来西亚",
+    "official_name": "马来西亚",
+    "official_website": "https://www.malaysia.gov.my",
+    "un_mission": "https://www.un.org/en/member-states/malaysia",
+    "description": "马来西亚是东南亚重要国家，积极参与联合国事务。马来西亚在地区合作中发挥重要作用。"
+  },
+  "singapore": {
+    "name": "新加坡",
+    "official_name": "新加坡共和国",
+    "official_website": "https://www.gov.sg",
+    "un_mission": "https://www.un.org/en/member-states/singapore",
+    "description": "新加坡是东南亚重要国家，积极参与联合国事务。新加坡在国际合作中发挥重要作用。"
+  },
+  "new zealand": {
+    "name": "新西兰",
+    "official_name": "新西兰",
+    "official_website": "https://www.govt.nz",
+    "un_mission": "https://www.un.org/en/member-states/new-zealand",
+    "description": "新西兰是大洋洲重要国家，积极参与联合国事务。新西兰在国际合作中发挥重要作用。"
+  },
+  "sweden": {
+    "name": "瑞典",
+    "official_name": "瑞典王国",
+    "official_website": "https://www.government.se",
+    "un_mission": "https://www.un.org/en/member-states/sweden",
+    "description": "瑞典是北欧重要国家，积极参与联合国事务。瑞典在人道主义援助和发展合作中发挥重要作用。"
+  },
+  "norway": {
+    "name": "挪威",
+    "official_name": "挪威王国",
+    "official_website": "https://www.regjeringen.no",
+    "un_mission": "https://www.un.org/en/member-states/norway",
+    "description": "挪威是北欧重要国家，积极参与联合国事务。挪威在和平调解和可持续发展中发挥重要作用。"
+  },
+  "denmark": {
+    "name": "丹麦",
+    "official_name": "丹麦王国",
+    "official_website": "https://www.denmark.dk",
+    "un_mission": "https://www.un.org/en/member-states/denmark",
+    "description": "丹麦是北欧重要国家，积极参与联合国事务。丹麦在气候变化和发展合作中发挥重要作用。"
+  },
+  "finland": {
+    "name": "芬兰",
+    "official_name": "芬兰共和国",
+    "official_website": "https://www.valtioneuvosto.fi",
+    "un_mission": "https://www.un.org/en/member-states/finland",
+    "description": "芬兰是北欧重要国家，积极参与联合国事务。芬兰在和平与发展中发挥重要作用。"
+  },
+  "switzerland": {
+    "name": "瑞士",
+    "official_name": "瑞士联邦",
+    "official_website": "https://www.admin.ch",
+    "un_mission": "https://www.un.org/en/member-states/switzerland",
+    "description": "瑞士是欧洲重要国家，积极参与联合国事务。瑞士在国际组织和人道主义援助中发挥重要作用。"
+  },
+  "austria": {
+    "name": "奥地利",
+    "official_name": "奥地利共和国",
+    "official_website": "https://www.bka.gv.at",
+    "un_mission": "https://www.un.org/en/member-states/austria",
+    "description": "奥地利是中欧重要国家，积极参与联合国事务。奥地利在国际组织中发挥重要作用。"
+  },
+  "belgium": {
+    "name": "比利时",
+    "official_name": "比利时王国",
+    "official_website": "https://www.belgium.be",
+    "un_mission": "https://www.un.org/en/member-states/belgium",
+    "description": "比利时是西欧重要国家，积极参与联合国事务。比利时在欧盟和国际组织中发挥重要作用。"
+  },
+  "netherlands": {
+    "name": "荷兰",
+    "official_name": "荷兰王国",
+    "official_website": "https://www.government.nl",
+    "un_mission": "https://www.un.org/en/member-states/netherlands",
+    "description": "荷兰是西欧重要国家，积极参与联合国事务。荷兰在国际合作中发挥重要作用。"
+  },
+  "spain": {
+    "name": "西班牙",
+    "official_name": "西班牙王国",
+    "official_website": "https://www.lamoncloa.gob.es",
+    "un_mission": "https://www.un.org/en/member-states/spain",
+    "description": "西班牙是南欧重要国家，积极参与联合国事务。西班牙在国际合作中发挥重要作用。"
+  },
+  "italy": {
+    "name": "意大利",
+    "official_name": "意大利共和国",
+    "official_website": "https://www.governo.it",
+    "un_mission": "https://www.un.org/en/member-states/italy",
+    "description": "意大利是南欧重要国家，积极参与联合国事务。意大利在国际合作中发挥重要作用。"
+  },
+  "greece": {
+    "name": "希腊",
+    "official_name": "希腊共和国",
+    "official_website": "https://www.gov.gr",
+    "un_mission": "https://www.un.org/en/member-states/greece",
+    "description": "希腊是南欧重要国家，积极参与联合国事务。希腊在地区合作中发挥重要作用。"
+  },
+  "portugal": {
+    "name": "葡萄牙",
+    "official_name": "葡萄牙共和国",
+    "official_website": "https://www.portugal.gov.pt",
+    "un_mission": "https://www.un.org/en/member-states/portugal",
+    "description": "葡萄牙是西欧重要国家，积极参与联合国事务。葡萄牙在国际合作中发挥重要作用。"
+  },
+  "poland": {
+    "name": "波兰",
+    "official_name": "波兰共和国",
+    "official_website": "https://www.gov.pl",
+    "un_mission": "https://www.un.org/en/member-states/poland",
+    "description": "波兰是中欧重要国家，积极参与联合国事务。波兰在地区合作中发挥重要作用。"
+  },
+  "czech republic": {
+    "name": "捷克",
+    "official_name": "捷克共和国",
+    "official_website": "https://www.vlada.cz",
+    "un_mission": "https://www.un.org/en/member-states/czechia",
+    "description": "捷克是中欧重要国家，积极参与联合国事务。捷克在国际合作中发挥重要作用。"
+  },
+  "hungary": {
+    "name": "匈牙利",
+    "official_name": "匈牙利",
+    "official_website": "https://www.kormany.hu",
+    "un_mission": "https://www.un.org/en/member-states/hungary",
+    "description": "匈牙利是中欧重要国家，积极参与联合国事务。匈牙利在地区合作中发挥重要作用。"
+  },
+  "romania": {
+    "name": "罗马尼亚",
+    "official_name": "罗马尼亚",
+    "official_website": "https://www.gov.ro",
+    "un_mission": "https://www.un.org/en/member-states/romania",
+    "description": "罗马尼亚是东欧重要国家，积极参与联合国事务。罗马尼亚在地区合作中发挥重要作用。"
+  },
+  "bulgaria": {
+    "name": "保加利亚",
+    "official_name": "保加利亚共和国",
+    "official_website": "https://www.gov.bg",
+    "un_mission": "https://www.un.org/en/member-states/bulgaria",
+    "description": "保加利亚是东南欧重要国家，积极参与联合国事务。保加利亚在地区合作中发挥重要作用。"
+  },
+  "serbia": {
+    "name": "塞尔维亚",
+    "official_name": "塞尔维亚共和国",
+    "official_website": "https://www.srbija.gov.rs",
+    "un_mission": "https://www.un.org/en/member-states/serbia",
+    "description": "塞尔维亚是东南欧重要国家，积极参与联合国事务。塞尔维亚在地区合作中发挥重要作用。"
+  },
+  "croatia": {
+    "name": "克罗地亚",
+    "official_name": "克罗地亚共和国",
+    "official_website": "https://www.vlada.hr",
+    "un_mission": "https://www.un.org/en/member-states/croatia",
+    "description": "克罗地亚是东南欧重要国家，积极参与联合国事务。克罗地亚在地区合作中发挥重要作用。"
+  },
+  "slovenia": {
+    "name": "斯洛文尼亚",
+    "official_name": "斯洛文尼亚共和国",
+    "official_website": "https://www.gov.si",
+    "un_mission": "https://www.un.org/en/member-states/slovenia",
+    "description": "斯洛文尼亚是中欧重要国家，积极参与联合国事务。斯洛文尼亚在国际合作中发挥重要作用。"
+  },
+  "slovakia": {
+    "name": "斯洛伐克",
+    "official_name": "斯洛伐克共和国",
+    "official_website": "https://www.gov.sk",
+    "un_mission": "https://www.un.org/en/member-states/slovakia",
+    "description": "斯洛伐克是中欧重要国家，积极参与联合国事务。斯洛伐克在地区合作中发挥重要作用。"
+  },
+  "estonia": {
+    "name": "爱沙尼亚",
+    "official_name": "爱沙尼亚共和国",
+    "official_website": "https://www.valitsus.ee",
+    "un_mission": "https://www.un.org/en/member-states/estonia",
+    "description": "爱沙尼亚是北欧重要国家，积极参与联合国事务。爱沙尼亚在数字化和可持续发展中发挥重要作用。"
+  },
+  "latvia": {
+    "name": "拉脱维亚",
+    "official_name": "拉脱维亚共和国",
+    "official_website": "https://www.gov.lv",
+    "un_mission": "https://www.un.org/en/member-states/latvia",
+    "description": "拉脱维亚是北欧重要国家，积极参与联合国事务。拉脱维亚在地区合作中发挥重要作用。"
+  },
+  "lithuania": {
+    "name": "立陶宛",
+    "official_name": "立陶宛共和国",
+    "official_website": "https://www.lrv.lt",
+    "un_mission": "https://www.un.org/en/member-states/lithuania",
+    "description": "立陶宛是北欧重要国家，积极参与联合国事务。立陶宛在地区合作中发挥重要作用。"
+  },
+  "ireland": {
+    "name": "爱尔兰",
+    "official_name": "爱尔兰",
+    "official_website": "https://www.gov.ie",
+    "un_mission": "https://www.un.org/en/member-states/ireland",
+    "description": "爱尔兰是西欧重要国家，积极参与联合国事务。爱尔兰在国际合作中发挥重要作用。"
+  },
+  "iceland": {
+    "name": "冰岛",
+    "official_name": "冰岛共和国",
+    "official_website": "https://www.government.is",
+    "un_mission": "https://www.un.org/en/member-states/iceland",
+    "description": "冰岛是北欧重要国家，积极参与联合国事务。冰岛在气候变化和可持续发展中发挥重要作用。"
+  },
+  "luxembourg": {
+    "name": "卢森堡",
+    "official_name": "卢森堡大公国",
+    "official_website": "https://www.gouvernement.lu",
+    "un_mission": "https://www.un.org/en/member-states/luxembourg",
+    "description": "卢森堡是西欧重要国家，积极参与联合国事务。卢森堡在国际组织中发挥重要作用。"
+  },
+  "monaco": {
+    "name": "摩纳哥",
+    "official_name": "摩纳哥公国",
+    "official_website": "https://www.gouv.mc",
+    "un_mission": "https://www.un.org/en/member-states/monaco",
+    "description": "摩纳哥是欧洲小国，积极参与联合国事务。摩纳哥在环境保护和可持续发展中发挥重要作用。"
+  },
+  "andorra": {
+    "name": "安道尔",
+    "official_name": "安道尔公国",
+    "official_website": "https://www.govern.ad",
+    "un_mission": "https://www.un.org/en/member-states/andorra",
+    "description": "安道尔是欧洲小国，积极参与联合国事务。安道尔在国际合作中发挥重要作用。"
+  },
+  "malta": {
+    "name": "马耳他",
+    "official_name": "马耳他共和国",
+    "official_website": "https://www.gov.mt",
+    "un_mission": "https://www.un.org/en/member-states/malta",
+    "description": "马耳他是地中海重要国家，积极参与联合国事务。马耳他在地区合作中发挥重要作用。"
+  },
+  "cyprus": {
+    "name": "塞浦路斯",
+    "official_name": "塞浦路斯共和国",
+    "official_website": "https://www.gov.cy",
+    "un_mission": "https://www.un.org/en/member-states/cyprus",
+    "description": "塞浦路斯是地中海重要国家，积极参与联合国事务。塞浦路斯在地区合作中发挥重要作用。"
+  },
+  "albania": {
+    "name": "阿尔巴尼亚",
+    "official_name": "阿尔巴尼亚共和国",
+    "official_website": "https://www.gov.al",
+    "un_mission": "https://www.un.org/en/member-states/albania",
+    "description": "阿尔巴尼亚是东南欧重要国家，积极参与联合国事务。阿尔巴尼亚在地区合作中发挥重要作用。"
+  },
+  "north macedonia": {
+    "name": "北马其顿",
+    "official_name": "北马其顿共和国",
+    "official_website": "https://www.gov.mk",
+    "un_mission": "https://www.un.org/en/member-states/north-macedonia",
+    "description": "北马其顿是东南欧重要国家，积极参与联合国事务。北马其顿在地区合作中发挥重要作用。"
+  },
+  "montenegro": {
+    "name": "黑山",
+    "official_name": "黑山",
+    "official_website": "https://www.gov.me",
+    "un_mission": "https://www.un.org/en/member-states/montenegro",
+    "description": "黑山是东南欧重要国家，积极参与联合国事务。黑山在地区合作中发挥重要作用。"
+  },
+  "bosnia and herzegovina": {
+    "name": "波黑",
+    "official_name": "波斯尼亚和黑塞哥维那",
+    "official_website": "https://www.vijecanje.ba",
+    "un_mission": "https://www.un.org/en/member-states/bosnia-and-herzegovina",
+    "description": "波黑是东南欧重要国家，积极参与联合国事务。波黑在地区合作中发挥重要作用。"
+  },
+  "kosovo": {
+    "name": "科索沃",
+    "official_name": "科索沃共和国",
+    "official_website": "https://www.rks-gov.net",
+    "un_mission": "https://www.un.org/en/member-states/kosovo",
+    "description": "科索沃是东南欧地区，积极参与联合国事务。科索沃在地区合作中发挥重要作用。"
+  },
+  "moldova": {
+    "name": "摩尔多瓦",
+    "official_name": "摩尔多瓦共和国",
+    "official_website": "https://www.gov.md",
+    "un_mission": "https://www.un.org/en/member-states/republic-of-moldova",
+    "description": "摩尔多瓦是东欧重要国家，积极参与联合国事务。摩尔多瓦在地区合作中发挥重要作用。"
+  },
+  "belarus": {
+    "name": "白俄罗斯",
+    "official_name": "白俄罗斯共和国",
+    "official_website": "https://www.gov.by",
+    "un_mission": "https://www.un.org/en/member-states/belarus",
+    "description": "白俄罗斯是东欧重要国家，积极参与联合国事务。白俄罗斯在地区合作中发挥重要作用。"
+  },
+  "georgia": {
+    "name": "格鲁吉亚",
+    "official_name": "格鲁吉亚",
+    "official_website": "https://www.gov.ge",
+    "un_mission": "https://www.un.org/en/member-states/georgia",
+    "description": "格鲁吉亚是高加索地区重要国家，积极参与联合国事务。格鲁吉亚在地区合作中发挥重要作用。"
+  },
+  "armenia": {
+    "name": "亚美尼亚",
+    "official_name": "亚美尼亚共和国",
+    "official_website": "https://www.gov.am",
+    "un_mission": "https://www.un.org/en/member-states/armenia",
+    "description": "亚美尼亚是高加索地区重要国家，积极参与联合国事务。亚美尼亚在地区合作中发挥重要作用。"
+  },
+  "azerbaijan": {
+    "name": "阿塞拜疆",
+    "official_name": "阿塞拜疆共和国",
+    "official_website": "https://www.gov.az",
+    "un_mission": "https://www.un.org/en/member-states/azerbaijan",
+    "description": "阿塞拜疆是高加索地区重要国家，积极参与联合国事务。阿塞拜疆在地区合作中发挥重要作用。"
+  },
+  "kazakhstan": {
+    "name": "哈萨克斯坦",
+    "official_name": "哈萨克斯坦共和国",
+    "official_website": "https://www.gov.kz",
+    "un_mission": "https://www.un.org/en/member-states/kazakhstan",
+    "description": "哈萨克斯坦是中亚重要国家，积极参与联合国事务。哈萨克斯坦在地区合作中发挥重要作用。"
+  },
+  "uzbekistan": {
+    "name": "乌兹别克斯坦",
+    "official_name": "乌兹别克斯坦共和国",
+    "official_website": "https://www.gov.uz",
+    "un_mission": "https://www.un.org/en/member-states/uzbekistan",
+    "description": "乌兹别克斯坦是中亚重要国家，积极参与联合国事务。乌兹别克斯坦在地区合作中发挥重要作用。"
+  },
+  "turkmenistan": {
+    "name": "土库曼斯坦",
+    "official_name": "土库曼斯坦",
+    "official_website": "https://www.gov.tm",
+    "un_mission": "https://www.un.org/en/member-states/turkmenistan",
+    "description": "土库曼斯坦是中亚重要国家，积极参与联合国事务。土库曼斯坦在地区合作中发挥重要作用。"
+  },
+  "kyrgyzstan": {
+    "name": "吉尔吉斯斯坦",
+    "official_name": "吉尔吉斯共和国",
+    "official_website": "https://www.gov.kg",
+    "un_mission": "https://www.un.org/en/member-states/kyrgyzstan",
+    "description": "吉尔吉斯斯坦是中亚重要国家，积极参与联合国事务。吉尔吉斯斯坦在地区合作中发挥重要作用。"
+  },
+  "tajikistan": {
+    "name": "塔吉克斯坦",
+    "official_name": "塔吉克斯坦共和国",
+    "official_website": "https://www.gov.tj",
+    "un_mission": "https://www.un.org/en/member-states/tajikistan",
+    "description": "塔吉克斯坦是中亚重要国家，积极参与联合国事务。塔吉克斯坦在地区合作中发挥重要作用。"
+  },
+  "afghanistan": {
+    "name": "阿富汗",
+    "official_name": "阿富汗伊斯兰酋长国",
+    "official_website": "https://www.gov.af",
+    "un_mission": "https://www.un.org/en/member-states/afghanistan",
+    "description": "阿富汗是中亚重要国家，面临复杂的地区局势。阿富汗积极参与联合国事务，寻求国际支持。"
+  },
+  "pakistan": {
+    "name": "巴基斯坦",
+    "official_name": "巴基斯坦伊斯兰共和国",
+    "official_website": "https://www.gov.pk",
+    "un_mission": "https://www.un.org/en/member-states/pakistan",
+    "description": "巴基斯坦是南亚重要国家，积极参与联合国事务。巴基斯坦在联合国维和行动中贡献显著。"
+  },
+  "nepal": {
+    "name": "尼泊尔",
+    "official_name": "尼泊尔联邦民主共和国",
+    "official_website": "https://www.gov.np",
+    "un_mission": "https://www.un.org/en/member-states/nepal",
+    "description": "尼泊尔是南亚重要国家，积极参与联合国事务。尼泊尔在地区合作中发挥重要作用。"
+  },
+  "bhutan": {
+    "name": "不丹",
+    "official_name": "不丹王国",
+    "official_website": "https://www.gov.bt",
+    "un_mission": "https://www.un.org/en/member-states/bhutan",
+    "description": "不丹是南亚重要国家，积极参与联合国事务。不丹在环境保护和可持续发展中发挥重要作用。"
+  },
+  "sri lanka": {
+    "name": "斯里兰卡",
+    "official_name": "斯里兰卡民主社会主义共和国",
+    "official_website": "https://www.gov.lk",
+    "un_mission": "https://www.un.org/en/member-states/sri-lanka",
+    "description": "斯里兰卡是南亚重要国家，积极参与联合国事务。斯里兰卡在地区合作中发挥重要作用。"
+  },
+  "maldives": {
+    "name": "马尔代夫",
+    "official_name": "马尔代夫共和国",
+    "official_website": "https://www.presidency.gov.mv",
+    "un_mission": "https://www.un.org/en/member-states/maldives",
+    "description": "马尔代夫是印度洋岛国，积极参与联合国事务。马尔代夫在气候变化中发挥重要作用。"
+  },
+  "myanmar": {
+    "name": "缅甸",
+    "official_name": "缅甸联邦共和国",
+    "official_website": "https://www.gov.mm",
+    "un_mission": "https://www.un.org/en/member-states/myanmar",
+    "description": "缅甸是东南亚重要国家，积极参与联合国事务。缅甸在地区合作中发挥重要作用。"
+  },
+  "cambodia": {
+    "name": "柬埔寨",
+    "official_name": "柬埔寨王国",
+    "official_website": "https://www.gov.kh",
+    "un_mission": "https://www.un.org/en/member-states/cambodia",
+    "description": "柬埔寨是东南亚重要国家，积极参与联合国事务。柬埔寨在地区合作中发挥重要作用。"
+  },
+  "laos": {
+    "name": "老挝",
+    "official_name": "老挝人民民主共和国",
+    "official_website": "https://www.gov.la",
+    "un_mission": "https://www.un.org/en/member-states/lao-people-s-democratic-republic",
+    "description": "老挝是东南亚重要国家，积极参与联合国事务。老挝在地区合作中发挥重要作用。"
+  },
+  "brunei": {
+    "name": "文莱",
+    "official_name": "文莱达鲁萨兰国",
+    "official_website": "https://www.gov.bn",
+    "un_mission": "https://www.un.org/en/member-states/brunei-darussalam",
+    "description": "文莱是东南亚重要国家，积极参与联合国事务。文莱在地区合作中发挥重要作用。"
+  },
+  "papua new guinea": {
+    "name": "巴布亚新几内亚",
+    "official_name": "巴布亚新几内亚独立国",
+    "official_website": "https://www.gov.pg",
+    "un_mission": "https://www.un.org/en/member-states/papua-new-guinea",
+    "description": "巴布亚新几内亚是大洋洲重要国家，积极参与联合国事务。巴布亚新几内亚在地区合作中发挥重要作用。"
+  },
+  "fiji": {
+    "name": "斐济",
+    "official_name": "斐济共和国",
+    "official_website": "https://www.gov.fj",
+    "un_mission": "https://www.un.org/en/member-states/fiji",
+    "description": "斐济是大洋洲重要国家，积极参与联合国事务。斐济在气候变化中发挥重要作用。"
+  },
+  "solomon islands": {
+    "name": "所罗门群岛",
+    "official_name": "所罗门群岛",
+    "official_website": "https://www.govsolomonislands.gov.sb",
+    "un_mission": "https://www.un.org/en/member-states/solomon-islands",
+    "description": "所罗门群岛是大洋洲重要国家，积极参与联合国事务。所罗门群岛在地区合作中发挥重要作用。"
+  },
+  "vanuatu": {
+    "name": "瓦努阿图",
+    "official_name": "瓦努阿图共和国",
+    "official_website": "https://www.gov.vu",
+    "un_mission": "https://www.un.org/en/member-states/vanuatu",
+    "description": "瓦努阿图是大洋洲重要国家，积极参与联合国事务。瓦努阿图在气候变化中发挥重要作用。"
+  },
+  "samoa": {
+    "name": "萨摩亚",
+    "official_name": "萨摩亚独立国",
+    "official_website": "https://www.gov.ws",
+    "un_mission": "https://www.un.org/en/member-states/samoa",
+    "description": "萨摩亚是大洋洲重要国家，积极参与联合国事务。萨摩亚在气候变化中发挥重要作用。"
+  },
+  "tonga": {
+    "name": "汤加",
+    "official_name": "汤加王国",
+    "official_website": "https://www.gov.to",
+    "un_mission": "https://www.un.org/en/member-states/tonga",
+    "description": "汤加是大洋洲重要国家，积极参与联合国事务。汤加在气候变化中发挥重要作用。"
+  },
+  "kiribati": {
+    "name": "基里巴斯",
+    "official_name": "基里巴斯共和国",
+    "official_website": "https://www.gov.ki",
+    "un_mission": "https://www.un.org/en/member-states/kiribati",
+    "description": "基里巴斯是大洋洲重要国家，积极参与联合国事务。基里巴斯在气候变化中发挥重要作用。"
+  },
+  "tuvalu": {
+    "name": "图瓦卢",
+    "official_name": "图瓦卢",
+    "official_website": "https://www.gov.tv",
+    "un_mission": "https://www.un.org/en/member-states/tuvalu",
+    "description": "图瓦卢是大洋洲重要国家，积极参与联合国事务。图瓦卢在气候变化中发挥重要作用。"
+  },
+  "nauru": {
+    "name": "瑙鲁",
+    "official_name": "瑙鲁共和国",
+    "official_website": "https://www.gov.nr",
+    "un_mission": "https://www.un.org/en/member-states/nauru",
+    "description": "瑙鲁是大洋洲重要国家，积极参与联合国事务。瑙鲁在地区合作中发挥重要作用。"
+  },
+  "palau": {
+    "name": "帕劳",
+    "official_name": "帕劳共和国",
+    "official_website": "https://www.palaugov.pw",
+    "un_mission": "https://www.un.org/en/member-states/palau",
+    "description": "帕劳是大洋洲重要国家，积极参与联合国事务。帕劳在地区合作中发挥重要作用。"
+  },
+  "marshall islands": {
+    "name": "马绍尔群岛",
+    "official_name": "马绍尔群岛共和国",
+    "official_website": "https://www.rmiembassyus.org",
+    "un_mission": "https://www.un.org/en/member-states/marshall-islands",
+    "description": "马绍尔群岛是大洋洲重要国家，积极参与联合国事务。马绍尔群岛在地区合作中发挥重要作用。"
+  },
+  "micronesia": {
+    "name": "密克罗尼西亚",
+    "official_name": "密克罗尼西亚联邦",
+    "official_website": "https://www.fsmgov.org",
+    "un_mission": "https://www.un.org/en/member-states/federated-states-of-micronesia",
+    "description": "密克罗尼西亚是大洋洲重要国家，积极参与联合国事务。密克罗尼西亚在地区合作中发挥重要作用。"
+  },
+  "chile": {
+    "name": "智利",
+    "official_name": "智利共和国",
+    "official_website": "https://www.gob.cl",
+    "un_mission": "https://www.un.org/en/member-states/chile",
+    "description": "智利是南美洲重要国家，积极参与联合国事务。智利在地区合作中发挥重要作用。"
+  },
+  "peru": {
+    "name": "秘鲁",
+    "official_name": "秘鲁共和国",
+    "official_website": "https://www.gob.pe",
+    "un_mission": "https://www.un.org/en/member-states/peru",
+    "description": "秘鲁是南美洲重要国家，积极参与联合国事务。秘鲁在地区合作中发挥重要作用。"
+  },
+  "colombia": {
+    "name": "哥伦比亚",
+    "official_name": "哥伦比亚共和国",
+    "official_website": "https://www.gov.co",
+    "un_mission": "https://www.un.org/en/member-states/colombia",
+    "description": "哥伦比亚是南美洲重要国家，积极参与联合国事务。哥伦比亚在地区合作中发挥重要作用。"
+  },
+  "venezuela": {
+    "name": "委内瑞拉",
+    "official_name": "委内瑞拉玻利瓦尔共和国",
+    "official_website": "https://www.gob.ve",
+    "un_mission": "https://www.un.org/en/member-states/venezuela",
+    "description": "委内瑞拉是南美洲重要国家，积极参与联合国事务。委内瑞拉在地区合作中发挥重要作用。"
+  },
+  "ecuador": {
+    "name": "厄瓜多尔",
+    "official_name": "厄瓜多尔共和国",
+    "official_website": "https://www.gob.ec",
+    "un_mission": "https://www.un.org/en/member-states/ecuador",
+    "description": "厄瓜多尔是南美洲重要国家，积极参与联合国事务。厄瓜多尔在地区合作中发挥重要作用。"
+  },
+  "bolivia": {
+    "name": "玻利维亚",
+    "official_name": "多民族玻利维亚国",
+    "official_website": "https://www.gob.bo",
+    "un_mission": "https://www.un.org/en/member-states/bolivia",
+    "description": "玻利维亚是南美洲重要国家，积极参与联合国事务。玻利维亚在地区合作中发挥重要作用。"
+  },
+  "paraguay": {
+    "name": "巴拉圭",
+    "official_name": "巴拉圭共和国",
+    "official_website": "https://www.presidencia.gov.py",
+    "un_mission": "https://www.un.org/en/member-states/paraguay",
+    "description": "巴拉圭是南美洲重要国家，积极参与联合国事务。巴拉圭在地区合作中发挥重要作用。"
+  },
+  "uruguay": {
+    "name": "乌拉圭",
+    "official_name": "乌拉圭东岸共和国",
+    "official_website": "https://www.gub.uy",
+    "un_mission": "https://www.un.org/en/member-states/uruguay",
+    "description": "乌拉圭是南美洲重要国家，积极参与联合国事务。乌拉圭在地区合作中发挥重要作用。"
+  },
+  "guyana": {
+    "name": "圭亚那",
+    "official_name": "圭亚那合作共和国",
+    "official_website": "https://www.gov.gy",
+    "un_mission": "https://www.un.org/en/member-states/guyana",
+    "description": "圭亚那是南美洲重要国家，积极参与联合国事务。圭亚那在地区合作中发挥重要作用。"
+  },
+  "suriname": {
+    "name": "苏里南",
+    "official_name": "苏里南共和国",
+    "official_website": "https://www.gov.sr",
+    "un_mission": "https://www.un.org/en/member-states/suriname",
+    "description": "苏里南是南美洲重要国家，积极参与联合国事务。苏里南在地区合作中发挥重要作用。"
+  },
+  "french guiana": {
+    "name": "法属圭亚那",
+    "official_name": "法属圭亚那",
+    "official_website": "https://www.guyane.fr",
+    "un_mission": "https://www.un.org/en/member-states/french-guiana",
+    "description": "法属圭亚那是法国海外省，积极参与联合国事务。法属圭亚那在地区合作中发挥重要作用。"
+  },
+  "cuba": {
+    "name": "古巴",
+    "official_name": "古巴共和国",
+    "official_website": "https://www.cubagob.cu",
+    "un_mission": "https://www.un.org/en/member-states/cuba",
+    "description": "古巴是加勒比地区重要国家，积极参与联合国事务。古巴在地区合作中发挥重要作用。"
+  },
+  "haiti": {
+    "name": "海地",
+    "official_name": "海地共和国",
+    "official_website": "https://www.gouv.ht",
+    "un_mission": "https://www.un.org/en/member-states/haiti",
+    "description": "海地是加勒比地区重要国家，积极参与联合国事务。海地在地区合作中发挥重要作用。"
+  },
+  "dominican republic": {
+    "name": "多米尼加共和国",
+    "official_name": "多米尼加共和国",
+    "official_website": "https://www.gob.do",
+    "un_mission": "https://www.un.org/en/member-states/dominican-republic",
+    "description": "多米尼加共和国是加勒比地区重要国家，积极参与联合国事务。多米尼加在地区合作中发挥重要作用。"
+  },
+  "jamaica": {
+    "name": "牙买加",
+    "official_name": "牙买加",
+    "official_website": "https://www.jis.gov.jm",
+    "un_mission": "https://www.un.org/en/member-states/jamaica",
+    "description": "牙买加是加勒比地区重要国家，积极参与联合国事务。牙买加在地区合作中发挥重要作用。"
+  },
+  "trinidad and tobago": {
+    "name": "特立尼达和多巴哥",
+    "official_name": "特立尼达和多巴哥共和国",
+    "official_website": "https://www.gov.tt",
+    "un_mission": "https://www.un.org/en/member-states/trinidad-and-tobago",
+    "description": "特立尼达和多巴哥是加勒比地区重要国家，积极参与联合国事务。特立尼达和多巴哥在地区合作中发挥重要作用。"
+  },
+  "barbados": {
+    "name": "巴巴多斯",
+    "official_name": "巴巴多斯",
+    "official_website": "https://www.gov.bb",
+    "un_mission": "https://www.un.org/en/member-states/barbados",
+    "description": "巴巴多斯是加勒比地区重要国家，积极参与联合国事务。巴巴多斯在地区合作中发挥重要作用。"
+  },
+  "bahamas": {
+    "name": "巴哈马",
+    "official_name": "巴哈马国",
+    "official_website": "https://www.bahamas.gov.bs",
+    "un_mission": "https://www.un.org/en/member-states/bahamas",
+    "description": "巴哈马是加勒比地区重要国家，积极参与联合国事务。巴哈马在地区合作中发挥重要作用。"
+  },
+  "grenada": {
+    "name": "格林纳达",
+    "official_name": "格林纳达",
+    "official_website": "https://www.gov.gd",
+    "un_mission": "https://www.un.org/en/member-states/grenada",
+    "description": "格林纳达是加勒比地区重要国家，积极参与联合国事务。格林纳达在地区合作中发挥重要作用。"
+  },
+  "saint lucia": {
+    "name": "圣卢西亚",
+    "official_name": "圣卢西亚",
+    "official_website": "https://www.govt.lc",
+    "un_mission": "https://www.un.org/en/member-states/saint-lucia",
+    "description": "圣卢西亚是加勒比地区重要国家，积极参与联合国事务。圣卢西亚在地区合作中发挥重要作用。"
+  },
+  "saint vincent and the grenadines": {
+    "name": "圣文森特和格林纳丁斯",
+    "official_name": "圣文森特和格林纳丁斯",
+    "official_website": "https://www.gov.vc",
+    "un_mission": "https://www.un.org/en/member-states/saint-vincent-and-the-grenadines",
+    "description": "圣文森特和格林纳丁斯是加勒比地区重要国家，积极参与联合国事务。圣文森特和格林纳丁斯在地区合作中发挥重要作用。"
+  },
+  "antigua and barbuda": {
+    "name": "安提瓜和巴布达",
+    "official_name": "安提瓜和巴布达",
+    "official_website": "https://www.ab.gov.ag",
+    "un_mission": "https://www.un.org/en/member-states/antigua-and-barbuda",
+    "description": "安提瓜和巴布达是加勒比地区重要国家，积极参与联合国事务。安提瓜和巴布达在地区合作中发挥重要作用。"
+  },
+  "dominica": {
+    "name": "多米尼克",
+    "official_name": "多米尼克国",
+    "official_website": "https://www.gov.dm",
+    "un_mission": "https://www.un.org/en/member-states/dominica",
+    "description": "多米尼克是加勒比地区重要国家，积极参与联合国事务。多米尼克在地区合作中发挥重要作用。"
+  },
+  "saint kitts and nevis": {
+    "name": "圣基茨和尼维斯",
+    "official_name": "圣基茨和尼维斯联邦",
+    "official_website": "https://www.gov.kn",
+    "un_mission": "https://www.un.org/en/member-states/saint-kitts-and-nevis",
+    "description": "圣基茨和尼维斯是加勒比地区重要国家，积极参与联合国事务。圣基茨和尼维斯在地区合作中发挥重要作用。"
+  },
+  "belize": {
+    "name": "伯利兹",
+    "official_name": "伯利兹",
+    "official_website": "https://www.gov.bz",
+    "un_mission": "https://www.un.org/en/member-states/belize",
+    "description": "伯利兹是中美洲重要国家，积极参与联合国事务。伯利兹在地区合作中发挥重要作用。"
+  },
+  "guatemala": {
+    "name": "危地马拉",
+    "official_name": "危地马拉共和国",
+    "official_website": "https://www.guatemala.gob.gt",
+    "un_mission": "https://www.un.org/en/member-states/guatemala",
+    "description": "危地马拉是中美洲重要国家，积极参与联合国事务。危地马拉在地区合作中发挥重要作用。"
+  },
+  "el salvador": {
+    "name": "萨尔瓦多",
+    "official_name": "萨尔瓦多共和国",
+    "official_website": "https://www.gob.sv",
+    "un_mission": "https://www.un.org/en/member-states/el-salvador",
+    "description": "萨尔瓦多是中美洲重要国家，积极参与联合国事务。萨尔瓦多在地区合作中发挥重要作用。"
+  },
+  "honduras": {
+    "name": "洪都拉斯",
+    "official_name": "洪都拉斯共和国",
+    "official_website": "https://www.gob.hn",
+    "un_mission": "https://www.un.org/en/member-states/honduras",
+    "description": "洪都拉斯是中美洲重要国家，积极参与联合国事务。洪都拉斯在地区合作中发挥重要作用。"
+  },
+  "nicaragua": {
+    "name": "尼加拉瓜",
+    "official_name": "尼加拉瓜共和国",
+    "official_website": "https://www.presidencia.gob.ni",
+    "un_mission": "https://www.un.org/en/member-states/nicaragua",
+    "description": "尼加拉瓜是中美洲重要国家，积极参与联合国事务。尼加拉瓜在地区合作中发挥重要作用。"
+  },
+  "costa rica": {
+    "name": "哥斯达黎加",
+    "official_name": "哥斯达黎加共和国",
+    "official_website": "https://www.gov.cr",
+    "un_mission": "https://www.un.org/en/member-states/costa-rica",
+    "description": "哥斯达黎加是中美洲重要国家，积极参与联合国事务。哥斯达黎加在地区合作中发挥重要作用。"
+  },
+  "panama": {
+    "name": "巴拿马",
+    "official_name": "巴拿马共和国",
+    "official_website": "https://www.gob.pa",
+    "un_mission": "https://www.un.org/en/member-states/panama",
+    "description": "巴拿马是中美洲重要国家，积极参与联合国事务。巴拿马在地区合作中发挥重要作用。"
+  },
+  "algeria": {
+    "name": "阿尔及利亚",
+    "official_name": "阿尔及利亚民主人民共和国",
+    "official_website": "https://www.gov.dz",
+    "un_mission": "https://www.un.org/en/member-states/algeria",
+    "description": "阿尔及利亚是北非重要国家，积极参与联合国事务。阿尔及利亚在地区合作中发挥重要作用。"
+  },
+  "morocco": {
+    "name": "摩洛哥",
+    "official_name": "摩洛哥王国",
+    "official_website": "https://www.maroc.ma",
+    "un_mission": "https://www.un.org/en/member-states/morocco",
+    "description": "摩洛哥是北非重要国家，积极参与联合国事务。摩洛哥在地区合作中发挥重要作用。"
+  },
+  "tunisia": {
+    "name": "突尼斯",
+    "official_name": "突尼斯共和国",
+    "official_website": "https://www.tunisie.tn",
+    "un_mission": "https://www.un.org/en/member-states/tunisia",
+    "description": "突尼斯是北非重要国家，积极参与联合国事务。突尼斯在地区合作中发挥重要作用。"
+  },
+  "libya": {
+    "name": "利比亚",
+    "official_name": "利比亚国",
+    "official_website": "https://www.gov.ly",
+    "un_mission": "https://www.un.org/en/member-states/libya",
+    "description": "利比亚是北非重要国家，面临复杂的地区局势。利比亚积极参与联合国事务，寻求国际支持。"
+  },
+  "sudan": {
+    "name": "苏丹",
+    "official_name": "苏丹共和国",
+    "official_website": "https://www.sudan.gov.sd",
+    "un_mission": "https://www.un.org/en/member-states/sudan",
+    "description": "苏丹是东北非重要国家，面临复杂的地区局势。苏丹积极参与联合国事务，寻求国际支持。"
+  },
+  "south sudan": {
+    "name": "南苏丹",
+    "official_name": "南苏丹共和国",
+    "official_website": "https://www.gov.ss",
+    "un_mission": "https://www.un.org/en/member-states/south-sudan",
+    "description": "南苏丹是东北非重要国家，面临复杂的地区局势。南苏丹积极参与联合国事务，寻求国际支持。"
+  },
+  "ethiopia": {
+    "name": "埃塞俄比亚",
+    "official_name": "埃塞俄比亚联邦民主共和国",
+    "official_website": "https://www.ethiopia.gov.et",
+    "un_mission": "https://www.un.org/en/member-states/ethiopia",
+    "description": "埃塞俄比亚是东非重要国家，积极参与联合国事务。埃塞俄比亚在地区合作中发挥重要作用。"
+  },
+  "kenya": {
+    "name": "肯尼亚",
+    "official_name": "肯尼亚共和国",
+    "official_website": "https://www.kenya.go.ke",
+    "un_mission": "https://www.un.org/en/member-states/kenya",
+    "description": "肯尼亚是东非重要国家，积极参与联合国事务。肯尼亚在地区合作中发挥重要作用。"
+  },
+  "tanzania": {
+    "name": "坦桑尼亚",
+    "official_name": "坦桑尼亚联合共和国",
+    "official_website": "https://www.tanzania.go.tz",
+    "un_mission": "https://www.un.org/en/member-states/united-republic-of-tanzania",
+    "description": "坦桑尼亚是东非重要国家，积极参与联合国事务。坦桑尼亚在地区合作中发挥重要作用。"
+  },
+  "uganda": {
+    "name": "乌干达",
+    "official_name": "乌干达共和国",
+    "official_website": "https://www.uganda.go.ug",
+    "un_mission": "https://www.un.org/en/member-states/uganda",
+    "description": "乌干达是东非重要国家，积极参与联合国事务。乌干达在地区合作中发挥重要作用。"
+  },
+  "rwanda": {
+    "name": "卢旺达",
+    "official_name": "卢旺达共和国",
+    "official_website": "https://www.gov.rw",
+    "un_mission": "https://www.un.org/en/member-states/rwanda",
+    "description": "卢旺达是东非重要国家，积极参与联合国事务。卢旺达在地区合作中发挥重要作用。"
+  },
+  "burundi": {
+    "name": "布隆迪",
+    "official_name": "布隆迪共和国",
+    "official_website": "https://www.gov.bi",
+    "un_mission": "https://www.un.org/en/member-states/burundi",
+    "description": "布隆迪是东非重要国家，积极参与联合国事务。布隆迪在地区合作中发挥重要作用。"
+  },
+  "somalia": {
+    "name": "索马里",
+    "official_name": "索马里联邦共和国",
+    "official_website": "https://www.somalia.gov.so",
+    "un_mission": "https://www.un.org/en/member-states/somalia",
+    "description": "索马里是东非重要国家，面临复杂的地区局势。索马里积极参与联合国事务，寻求国际支持。"
+  },
+  "djibouti": {
+    "name": "吉布提",
+    "official_name": "吉布提共和国",
+    "official_website": "https://www.presidence.dj",
+    "un_mission": "https://www.un.org/en/member-states/djibouti",
+    "description": "吉布提是东非重要国家，积极参与联合国事务。吉布提在地区合作中发挥重要作用。"
+  },
+  "eritrea": {
+    "name": "厄立特里亚",
+    "official_name": "厄立特里亚国",
+    "official_website": "https://www.shabait.com",
+    "un_mission": "https://www.un.org/en/member-states/eritrea",
+    "description": "厄立特里亚是东非重要国家，积极参与联合国事务。厄立特里亚在地区合作中发挥重要作用。"
+  },
+  "chad": {
+    "name": "乍得",
+    "official_name": "乍得共和国",
+    "official_website": "https://www.tchad.gouv.td",
+    "un_mission": "https://www.un.org/en/member-states/chad",
+    "description": "乍得是中非重要国家，积极参与联合国事务。乍得在地区合作中发挥重要作用。"
+  },
+  "niger": {
+    "name": "尼日尔",
+    "official_name": "尼日尔共和国",
+    "official_website": "https://www.gouv.ne",
+    "un_mission": "https://www.un.org/en/member-states/niger",
+    "description": "尼日尔是西非重要国家，积极参与联合国事务。尼日尔在地区合作中发挥重要作用。"
+  },
+  "mali": {
+    "name": "马里",
+    "official_name": "马里共和国",
+    "official_website": "https://www.mali.gouv.ml",
+    "un_mission": "https://www.un.org/en/member-states/mali",
+    "description": "马里是西非重要国家，积极参与联合国事务。马里在地区合作中发挥重要作用。"
+  },
+  "burkina faso": {
+    "name": "布基纳法索",
+    "official_name": "布基纳法索",
+    "official_website": "https://www.gov.bf",
+    "un_mission": "https://www.un.org/en/member-states/burkina-faso",
+    "description": "布基纳法索是西非重要国家，积极参与联合国事务。布基纳法索在地区合作中发挥重要作用。"
+  },
+  "senegal": {
+    "name": "塞内加尔",
+    "official_name": "塞内加尔共和国",
+    "official_website": "https://www.gouv.sn",
+    "un_mission": "https://www.un.org/en/member-states/senegal",
+    "description": "塞内加尔是西非重要国家，积极参与联合国事务。塞内加尔在地区合作中发挥重要作用。"
+  },
+  "gambia": {
+    "name": "冈比亚",
+    "official_name": "冈比亚共和国",
+    "official_website": "https://www.gov.gm",
+    "un_mission": "https://www.un.org/en/member-states/gambia",
+    "description": "冈比亚是西非重要国家，积极参与联合国事务。冈比亚在地区合作中发挥重要作用。"
+  },
+  "guinea-bissau": {
+    "name": "几内亚比绍",
+    "official_name": "几内亚比绍共和国",
+    "official_website": "https://www.gov.gw",
+    "un_mission": "https://www.un.org/en/member-states/guinea-bissau",
+    "description": "几内亚比绍是西非重要国家，积极参与联合国事务。几内亚比绍在地区合作中发挥重要作用。"
+  },
+  "guinea": {
+    "name": "几内亚",
+    "official_name": "几内亚共和国",
+    "official_website": "https://www.gov.gn",
+    "un_mission": "https://www.un.org/en/member-states/guinea",
+    "description": "几内亚是西非重要国家，积极参与联合国事务。几内亚在地区合作中发挥重要作用。"
+  },
+  "sierra leone": {
+    "name": "塞拉利昂",
+    "official_name": "塞拉利昂共和国",
+    "official_website": "https://www.gov.sl",
+    "un_mission": "https://www.un.org/en/member-states/sierra-leone",
+    "description": "塞拉利昂是西非重要国家，积极参与联合国事务。塞拉利昂在地区合作中发挥重要作用。"
+  },
+  "liberia": {
+    "name": "利比里亚",
+    "official_name": "利比里亚共和国",
+    "official_website": "https://www.emansion.gov.lr",
+    "un_mission": "https://www.un.org/en/member-states/liberia",
+    "description": "利比里亚是西非重要国家，积极参与联合国事务。利比里亚在地区合作中发挥重要作用。"
+  },
+  "ivory coast": {
+    "name": "科特迪瓦",
+    "official_name": "科特迪瓦共和国",
+    "official_website": "https://www.gouv.ci",
+    "un_mission": "https://www.un.org/en/member-states/cote-divoire",
+    "description": "科特迪瓦是西非重要国家，积极参与联合国事务。科特迪瓦在地区合作中发挥重要作用。"
+  },
+  "ghana": {
+    "name": "加纳",
+    "official_name": "加纳共和国",
+    "official_website": "https://www.ghana.gov.gh",
+    "un_mission": "https://www.un.org/en/member-states/ghana",
+    "description": "加纳是西非重要国家，积极参与联合国事务。加纳在地区合作中发挥重要作用。"
+  },
+  "togo": {
+    "name": "多哥",
+    "official_name": "多哥共和国",
+    "official_website": "https://www.gouv.tg",
+    "un_mission": "https://www.un.org/en/member-states/togo",
+    "description": "多哥是西非重要国家，积极参与联合国事务。多哥在地区合作中发挥重要作用。"
+  },
+  "benin": {
+    "name": "贝宁",
+    "official_name": "贝宁共和国",
+    "official_website": "https://www.gouv.bj",
+    "un_mission": "https://www.un.org/en/member-states/benin",
+    "description": "贝宁是西非重要国家，积极参与联合国事务。贝宁在地区合作中发挥重要作用。"
+  },
+  "cameroon": {
+    "name": "喀麦隆",
+    "official_name": "喀麦隆共和国",
+    "official_website": "https://www.spm.gov.cm",
+    "un_mission": "https://www.un.org/en/member-states/cameroon",
+    "description": "喀麦隆是中非重要国家，积极参与联合国事务。喀麦隆在地区合作中发挥重要作用。"
+  },
+  "equatorial guinea": {
+    "name": "赤道几内亚",
+    "official_name": "赤道几内亚共和国",
+    "official_website": "https://www.guineaecuatorial.com",
+    "un_mission": "https://www.un.org/en/member-states/equatorial-guinea",
+    "description": "赤道几内亚是中非重要国家，积极参与联合国事务。赤道几内亚在地区合作中发挥重要作用。"
+  },
+  "gabon": {
+    "name": "加蓬",
+    "official_name": "加蓬共和国",
+    "official_website": "https://www.gouv.ga",
+    "un_mission": "https://www.un.org/en/member-states/gabon",
+    "description": "加蓬是中非重要国家，积极参与联合国事务。加蓬在地区合作中发挥重要作用。"
+  },
+  "congo": {
+    "name": "刚果共和国",
+    "official_name": "刚果共和国",
+    "official_website": "https://www.gouv.cg",
+    "un_mission": "https://www.un.org/en/member-states/congo",
+    "description": "刚果共和国是中非重要国家，积极参与联合国事务。刚果共和国在地区合作中发挥重要作用。"
+  },
+  "democratic republic of the congo": {
+    "name": "刚果民主共和国",
+    "official_name": "刚果民主共和国",
+    "official_website": "https://www.presidentrdc.cd",
+    "un_mission": "https://www.un.org/en/member-states/democratic-republic-of-the-congo",
+    "description": "刚果民主共和国是中非重要国家，积极参与联合国事务。刚果民主共和国在地区合作中发挥重要作用。"
+  },
+  "central african republic": {
+    "name": "中非共和国",
+    "official_name": "中非共和国",
+    "official_website": "https://www.gouv.cf",
+    "un_mission": "https://www.un.org/en/member-states/central-african-republic",
+    "description": "中非共和国是中非重要国家，积极参与联合国事务。中非共和国在地区合作中发挥重要作用。"
+  },
+  "angola": {
+    "name": "安哥拉",
+    "official_name": "安哥拉共和国",
+    "official_website": "https://www.gov.ao",
+    "un_mission": "https://www.un.org/en/member-states/angola",
+    "description": "安哥拉是南部非洲重要国家，积极参与联合国事务。安哥拉在地区合作中发挥重要作用。"
+  },
+  "zambia": {
+    "name": "赞比亚",
+    "official_name": "赞比亚共和国",
+    "official_website": "https://www.zambia.gov.zm",
+    "un_mission": "https://www.un.org/en/member-states/zambia",
+    "description": "赞比亚是南部非洲重要国家，积极参与联合国事务。赞比亚在地区合作中发挥重要作用。"
+  },
+  "zimbabwe": {
+    "name": "津巴布韦",
+    "official_name": "津巴布韦共和国",
+    "official_website": "https://www.gov.zw",
+    "un_mission": "https://www.un.org/en/member-states/zimbabwe",
+    "description": "津巴布韦是南部非洲重要国家，积极参与联合国事务。津巴布韦在地区合作中发挥重要作用。"
+  },
+  "botswana": {
+    "name": "博茨瓦纳",
+    "official_name": "博茨瓦纳共和国",
+    "official_website": "https://www.gov.bw",
+    "un_mission": "https://www.un.org/en/member-states/botswana",
+    "description": "博茨瓦纳是南部非洲重要国家，积极参与联合国事务。博茨瓦纳在地区合作中发挥重要作用。"
+  },
+  "namibia": {
+    "name": "纳米比亚",
+    "official_name": "纳米比亚共和国",
+    "official_website": "https://www.gov.na",
+    "un_mission": "https://www.un.org/en/member-states/namibia",
+    "description": "纳米比亚是南部非洲重要国家，积极参与联合国事务。纳米比亚在地区合作中发挥重要作用。"
+  },
+  "mozambique": {
+    "name": "莫桑比克",
+    "official_name": "莫桑比克共和国",
+    "official_website": "https://www.gov.mz",
+    "un_mission": "https://www.un.org/en/member-states/mozambique",
+    "description": "莫桑比克是南部非洲重要国家，积极参与联合国事务。莫桑比克在地区合作中发挥重要作用。"
+  },
+  "madagascar": {
+    "name": "马达加斯加",
+    "official_name": "马达加斯加共和国",
+    "official_website": "https://www.president.gov.mg",
+    "un_mission": "https://www.un.org/en/member-states/madagascar",
+    "description": "马达加斯加是印度洋岛国，积极参与联合国事务。马达加斯加在地区合作中发挥重要作用。"
+  },
+  "mauritius": {
+    "name": "毛里求斯",
+    "official_name": "毛里求斯共和国",
+    "official_website": "https://www.govmu.org",
+    "un_mission": "https://www.un.org/en/member-states/mauritius",
+    "description": "毛里求斯是印度洋岛国，积极参与联合国事务。毛里求斯在地区合作中发挥重要作用。"
+  },
+  "comoros": {
+    "name": "科摩罗",
+    "official_name": "科摩罗联盟",
+    "official_website": "https://www.gouv.km",
+    "un_mission": "https://www.un.org/en/member-states/comoros",
+    "description": "科摩罗是印度洋岛国，积极参与联合国事务。科摩罗在地区合作中发挥重要作用。"
+  },
+  "seychelles": {
+    "name": "塞舌尔",
+    "official_name": "塞舌尔共和国",
+    "official_website": "https://www.egov.sc",
+    "un_mission": "https://www.un.org/en/member-states/seychelles",
+    "description": "塞舌尔是印度洋岛国，积极参与联合国事务。塞舌尔在地区合作中发挥重要作用。"
+  },
+  "mauritania": {
+    "name": "毛里塔尼亚",
+    "official_name": "毛里塔尼亚伊斯兰共和国",
+    "official_website": "https://www.gov.mr",
+    "un_mission": "https://www.un.org/en/member-states/mauritania",
+    "description": "毛里塔尼亚是西非重要国家，积极参与联合国事务。毛里塔尼亚在地区合作中发挥重要作用。"
+  },
+  "cape verde": {
+    "name": "佛得角",
+    "official_name": "佛得角共和国",
+    "official_website": "https://www.gov.cv",
+    "un_mission": "https://www.un.org/en/member-states/cape-verde",
+    "description": "佛得角是西非岛国，积极参与联合国事务。佛得角在地区合作中发挥重要作用。"
+  },
+  "lebanon": {
+    "name": "黎巴嫩",
+    "official_name": "黎巴嫩共和国",
+    "official_website": "https://www.president.gov.lb",
+    "un_mission": "https://www.un.org/en/member-states/lebanon",
+    "description": "黎巴嫩是中东地区重要国家，积极参与联合国事务。黎巴嫩在地区合作中发挥重要作用。"
+  },
+  "jordan": {
+    "name": "约旦",
+    "official_name": "约旦哈希姆王国",
+    "official_website": "https://www.pm.gov.jo",
+    "un_mission": "https://www.un.org/en/member-states/jordan",
+    "description": "约旦是中东地区重要国家，积极参与联合国事务。约旦在地区合作中发挥重要作用。"
+  },
+  "iraq": {
+    "name": "伊拉克",
+    "official_name": "伊拉克共和国",
+    "official_website": "https://www.cmoi.gov.iq",
+    "un_mission": "https://www.un.org/en/member-states/iraq",
+    "description": "伊拉克是中东地区重要国家，积极参与联合国事务。伊拉克在地区合作中发挥重要作用。"
+  },
+  "kuwait": {
+    "name": "科威特",
+    "official_name": "科威特国",
+    "official_website": "https://www.e.gov.kw",
+    "un_mission": "https://www.un.org/en/member-states/kuwait",
+    "description": "科威特是中东地区重要国家，积极参与联合国事务。科威特在地区合作中发挥重要作用。"
+  },
+  "qatar": {
+    "name": "卡塔尔",
+    "official_name": "卡塔尔国",
+    "official_website": "https://www.gov.qa",
+    "un_mission": "https://www.un.org/en/member-states/qatar",
+    "description": "卡塔尔是中东地区重要国家，积极参与联合国事务。卡塔尔在地区合作中发挥重要作用。"
+  },
+  "bahrain": {
+    "name": "巴林",
+    "official_name": "巴林王国",
+    "official_website": "https://www.bna.bh",
+    "un_mission": "https://www.un.org/en/member-states/bahrain",
+    "description": "巴林是中东地区重要国家，积极参与联合国事务。巴林在地区合作中发挥重要作用。"
+  },
+  "united arab emirates": {
+    "name": "阿联酋",
+    "official_name": "阿拉伯联合酋长国",
+    "official_website": "https://www.government.ae",
+    "un_mission": "https://www.un.org/en/member-states/united-arab-emirates",
+    "description": "阿联酋是中东地区重要国家，积极参与联合国事务。阿联酋在地区合作中发挥重要作用。"
+  },
+  "oman": {
+    "name": "阿曼",
+    "official_name": "阿曼苏丹国",
+    "official_website": "https://www.oman.om",
+    "un_mission": "https://www.un.org/en/member-states/oman",
+    "description": "阿曼是中东地区重要国家，积极参与联合国事务。阿曼在地区合作中发挥重要作用。"
+  },
+  "yemen": {
+    "name": "也门",
+    "official_name": "也门共和国",
+    "official_website": "https://www.yemen.gov.ye",
+    "un_mission": "https://www.un.org/en/member-states/yemen",
+    "description": "也门是中东地区重要国家，面临复杂的地区局势。也门积极参与联合国事务，寻求国际支持。"
+  }
+}
